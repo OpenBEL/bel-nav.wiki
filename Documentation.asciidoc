@@ -1,0 +1,5 @@
+BEL Navigator - Documentation
+-----------------------------
+
+. link:../Configuration[Configuration]
+. link:../Features[Features]
