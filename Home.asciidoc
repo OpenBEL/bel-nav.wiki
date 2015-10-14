@@ -1,5 +1,4 @@
 Are you looking for BEL Navigator documentation?
 ++++++++++++++++++++++++++++++++++++++++++++++++
 
-* Visit link:Documentation[Documentation]
-
+Visit link:Documentation[Documentation].
