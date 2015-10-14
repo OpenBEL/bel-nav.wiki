@@ -1,0 +1,29 @@
+Configuration
+-------------
+
+Configuration of the BEL Navigator App
+
+The BEL Navigator App
+~~~~~~~~~~~~~~~~~~~~~
+
+image:http://cytoscape.selventa.com/help/lessons/images/Configuration/media_1439225194842.png[]
+
+Once installed, BEL Navigator can be accessed through the Apps menu.
+
+Configuration
+~~~~~~~~~~~~~
+
+image:http://cytoscape.selventa.com/help/lessons/images/Configuration/media_1439235243385.png[]
+
+Go to +Apps → BEL Navigator → Configure+ to open the Configure OpenBEL window.
+
+. Enter the URL for your BEL Framework web services.
+. Click Add
+. Select desired url as Default.
+. Click OK to save and close the window.
+
+TIP
++++
+
+You will need to launch the OpenBEL Web API. 
+From your BEL Framework installation, type +start-server.cmd+ (Windows) or +./start-server.sh+ (Unix). More information can be found http://wiki.openbel.org/display/BFD/Getting+Started+-+Getting+Started+Guide[here].
