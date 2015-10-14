@@ -94,19 +94,27 @@ image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_
 
 The Knowledge Neighborhood window consists of facets for filtering (left) and a results table (right) containing a row for each statement associated with an adjacent edge.
 
-Key facets:
+Key facets
+++++++++++
 
-Direction - Filter for edges Upstream/Downstream of selected node(s).
-Entities - Namespace Values in the edge Source or Target terms.
-Functions - BEL Functions for the edge Source or Target terms.
-Relationship - The BEL relationship connecting source and target.
+* Direction - Filter for edges Upstream/Downstream of selected node(s).
+* Entities - Namespace Values in the edge Source or Target terms.
+* Functions - BEL Functions for the edge Source or Target terms.
+* Relationship - The BEL relationship connecting source and target.
+
 Additional facets are included for Citation, Species, and other annotations. Click the arrow icon in the upper right hand corner of a facet to expand.
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599237322.png[]
 
-Here, within the Direction facet, the Downstream edges are selected for inclusion.
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599406146.png[]
+
+Here, within the *Direction* facet, the Downstream edges are selected for inclusion.
 
 
-Here, within the Functions facet, rnaAbundance is selected for inclusion.
+
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599406146.png[]
+
+Here, within the *Functions* facet, rnaAbundance is selected for inclusion.
 
 
 Here, within the Relationship facet, the direct relationships directlyIncreases and directlyDecreases are selected for inclusion.
