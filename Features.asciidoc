@@ -27,7 +27,7 @@ Search Nodes
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1439235845398.png[]
 
-You can use the *Search Nodes* function to add nodes from a BEL Knowledge Network to any open Cytoscape Network window. If you do not have an open network, a new network "Network" will be launched. To launch the Search Nodes dialog window, go to Apps → BEL Navigator → Search Nodes (Ctrl + Alt + N)
+You can use the *Search Nodes* function to add nodes from a BEL Knowledge Network to any open Cytoscape Network window. If you do not have an open network, a new network "Network" will be launched. To launch the Search Nodes dialog window, go to *Apps → BEL Navigator → Search Nodes* (Ctrl + Alt + N)
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397588668664.png[]
 
@@ -43,8 +43,8 @@ image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_
 TIPS
 ++++
 
-. You can sort the search results by column: BEL Function, Label, or whether an entry is already Present in the network view.
-. Some results may have node labels outside of the selected namespace. These should be equivalent to values matching the selected namespace and entity text.
+* You can sort the search results by column: BEL Function, Label, or whether an entry is already Present in the network view.
+* Some results may have node labels outside of the selected namespace. These should be equivalent to values matching the selected namespace and entity text.
 
 Search Nodes Using Entities From File
 -------------------------------------
@@ -59,7 +59,7 @@ Link to Knowledge Network
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1439238601194.png[]
 
 If you import a BEL network, you will need to link it to a Knowledge Network, in order to Expand nodes or view Evidence.
-From the menu bar, or right-click menu, go to Apps → BEL Navigator → Link to Knowledge Network (Ctrl + Alt + L).
+From the menu bar, or right-click menu, go to *Apps → BEL Navigator → Link to Knowledge Network* (Ctrl + Alt + L).
 
 TIP
 +++
@@ -71,7 +71,7 @@ Expand Node
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1439238780116.png[]
 
-To expand your network to include all of the adjacent nodes and edges from the linked Knowledge Network, select one or more nodes and right-click on any selected node. From the right-click menu, go to *Apps* → *BEL Navigator* → *Expand Node*.
+To expand your network to include all of the adjacent nodes and edges from the linked Knowledge Network, select one or more nodes and right-click on any selected node. From the right-click menu, go to *Apps → BEL Navigator → Expand Node*.
 
 All of the nodes and edges immediately adjacent to the selected node(s) will be added to the network view.
 
@@ -85,7 +85,7 @@ Knowledge Neighborhood
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1439238858618.png[]
 
-The Knowledge Neighborhood allows you to filter, select, and add adjacent nodes and edges. Select one or more nodes and right-click on any selected node. From the right-click menu, go to Apps → BEL Navigator → Show Neighborhood. The Knowledge Neighborhood window will launch.
+The Knowledge Neighborhood allows you to filter, select, and add adjacent nodes and edges. Select one or more nodes and right-click on any selected node. From the right-click menu, go to *Apps → BEL Navigator → Show Neighborhood*. The Knowledge Neighborhood window will launch.
 
 Knowledge Neighborhood Window
 -----------------------------
@@ -106,60 +106,73 @@ Additional facets are included for Citation, Species, and other annotations. Cli
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599237322.png[]
 
-image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599406146.png[]
-
 Here, within the *Direction* facet, the Downstream edges are selected for inclusion.
-
-
 
 image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599406146.png[]
 
 Here, within the *Functions* facet, rnaAbundance is selected for inclusion.
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599541862.png[]
 
-Here, within the Relationship facet, the direct relationships directlyIncreases and directlyDecreases are selected for inclusion.
+Here, within the *Relationship* facet, the direct relationships directlyIncreases and directlyDecreases are selected for inclusion.
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599648895.png[]
 
-After applying the above filters (Direction, Functions, Relationship), 9 of 235 statements remain. Select one or more edges and click Add Selected Edges.
+After applying the above filters (Direction, Functions, Relationship), 9 of 235 statements remain. Select one or more edges and click *Add Selected Edges*.
 
-TIPs:
+TIPS
+++++
 
-Use Ctrl + A to select all edges in the table.
-You will need to apply a Layout after adding edges.
+* Use *Ctrl + A* to select all edges in the table.
+* You will need to apply a Layout after adding edges.
 
-Node tscript(p(HGNC:NFAT5)) with selected edges from Knowledge Neighborhood, and organic layout applied.
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397599898403.png[]
+
+Node _tscript(p(HGNC:NFAT5))_ with selected edges from Knowledge Neighborhood, and organic layout applied.
 
 Table Panel
+-----------
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397600246293.png[]
 
 The Table Panel contains a set of tables with information about the Nodes, Edges, and Network.
 For the Node and Edge tables, click the icon in the upper left hand corner to toggle between showing all or showing only information about selected nodes/edges.
 
 Table Panel - BEL.Evidence Table
+--------------------------------
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397660994835.png[]
 
-The BEL.Evidence table appears in the Unassigned Tables tab in the Table Panel if your network view includes edges. A row with each Evidence (statement plus citation and annotation information) associated with the edges in your network is provided. These are indexed by edge ID (SUID in the Edge Table).
+The *BEL.Evidence* table appears in the *Unassigned Tables* tab in the Table Panel if your network view includes edges. A row with each Evidence (statement plus citation and annotation information) associated with the edges in your network is provided. These are indexed by edge ID (SUID in the Edge Table).
 
-TIP:
+TIP
++++
 
-The BEL.Evidence table (or any other Table Panel Table) can be exported via menu File -> Export -> Table.
+The *BEL.Evidence* table (or any other Table Panel Table) can be exported via menu *File → Export → Table*.
+
 View Evidence
+-------------
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1397600035488.png[]
 
 A view of the Evidence (statements together with Citation and any other annotations) associated with each edge is available through the Results Panel.
 
-Select an edge (if multiple edges are selected, the last one selected will be used). Selected edges are red by default.
-Right click on the edge and go to Apps -> BEL Navigator -> Show Evidence. The results panel will launch if it not already open.
-All statements associated with the selected edge will display in the Statements window. Select a statement to view the associated citation and annotations; the first statement is selected by default.
-Citation information and Annotations.
-To associate a specific evidence with the edge, check the Add to Edge Table box. Evidence added to the edge table can be saved or exported along with your network.
-TIP:
-You can also access the Evidence view directly through the Results Panel (open via View -> Show Results Panel). If you have selected an edge, the Evidence tab will display the information for that edge.
+. Select an edge (if multiple edges are selected, the last one selected will be used). Selected edges are *red* by default.
+. Right click on the edge and go to *Apps → BEL Navigator → Show Evidence*. The results panel will launch if it not already open.
+. All statements associated with the selected edge will display in the *Statements* window. Select a statement to view the associated citation and annotations; the first statement is selected by default.
+. Citation information and Annotations.
+. To associate a specific evidence with the edge, check the *Add to Edge Table* box. Evidence added to the edge table can be saved or exported along with your network.
+
+TIP
++++
+
+You can also access the Evidence view directly through the Results Panel (open via *View → Show Results Panel*). If you have selected an edge, the Evidence tab will display the information for that edge.
 
 Open Knowledge Network
+----------------------
 
+image:http://cytoscape.selventa.com/help/lessons/images/Cytoscape_BEL_Navigator_App/media_1439239155693.png[]
 
-Instead of adding specific nodes and edges, you can open an entire BEL Knowledge Network at once; go to File -> New -> Network -> From Knowledge Network. This is a useful feature if you have smaller networks compiled in your BEL Framework and would like to load the entire network.
-This is NOT recommended for large networks. For example, a network compiled from the OpenBEL Small Corpus, contains more than 7,500 nodes and may not load completely before timing out.
+Instead of adding specific nodes and edges, you can open an entire BEL Knowledge Network at once; go to *File → New → Network → From Knowledge Network*. This is a useful feature if you have smaller networks compiled in your BEL Framework and would like to load the entire network.
 
-Previous Page: Configuration	Table of Contents	
+This is *NOT* recommended for large networks. For example, a network compiled from the OpenBEL _Small Corpus_, contains more than 7,500 nodes and may not load completely before timing out.
